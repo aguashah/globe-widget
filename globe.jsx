@@ -1,5 +1,5 @@
 // GLOBE//GUESS — find the mystery country, Globle-style, for Übersicht (230 × 314, same panel as NOTE//PAD)
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/globe-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/globe-widget).
 // No backend. Saved in ~/Library/Application Support/STUDYTERM/globe.json: today's guesses + stats (streak, wins, played).
 //
 //   Type a country, ⏎ to guess (Tab completes, ↑↓ pick a suggestion, Esc clears). Every guess is coloured by its
